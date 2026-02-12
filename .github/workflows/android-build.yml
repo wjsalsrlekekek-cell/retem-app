@@ -41,6 +41,10 @@ jobs:
 
       - name: Sync Capacitor
         run: npx cap sync android
+
+      - name: Grant execute permission for gradlew
+        working-directory: ./retem-app/android
+        run: chmod +x gradlew
       
       - name: Build APK (Debug)
         working-directory: ./retem-app/android
